@@ -47,4 +47,4 @@ NOTION_TOKEN=secret_your_integration_token
 
 ---
 
-📩 robin.bagully@icloud.com | [LinkedIn](https://linkedin.com/in/robin-bagully)
+📩 robin@bagullyanalytics.com | [LinkedIn](https://linkedin.com/in/robin-bagully)
